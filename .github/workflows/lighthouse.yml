@@ -27,7 +27,7 @@ jobs:
           exit 1
 
       - name: Run Lighthouse
-        uses: treosh/lighthouse-ci-action@12.6.2
+        uses: treosh/lighthouse-ci-action@13.8.0
         with:
           urls: |
             http://127.0.0.1:8080/
